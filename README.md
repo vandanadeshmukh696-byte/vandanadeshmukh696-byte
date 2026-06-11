@@ -1,16 +1,84 @@
-## Hi there 👋
+# Hi, I'm Vandana Deshmukh 👋
 
-<!--
-**vandanadeshmukh696-byte/vandanadeshmukh696-byte** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Computer Science & Engineering Student  
+💻 Aspiring Software Engineer | Data Analytics Enthusiast | AI Learner
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am a Computer Science & Engineering student passionate about technology, software development, and data-driven problem solving. I enjoy learning new technologies, building projects, and improving my programming skills through continuous practice.
+
+---
+
+## 🚀 Technical Skills
+
+### Programming Languages
+- Java
+- Python
+- SQL
+
+### Data Analytics
+- NumPy
+- Pandas
+- Data Cleaning
+- Data Preprocessing
+
+### Database Management
+- Relational Databases
+- SQL Queries
+- Database Design
+
+### Tools & Platforms
+- Git
+- GitHub
+- IntelliJ IDEA
+
+---
+
+## 🎯 Areas of Interest
+
+- Software Development
+- Data Analytics
+- Artificial Intelligence
+- Machine Learning
+- Problem Solving
+- Open Source Learning
+
+---
+
+## 📚 Currently Learning
+
+- Data Structures & Algorithms (DSA)
+- Artificial Intelligence
+- Machine Learning
+- Advanced Python
+- Database Management Systems
+
+---
+
+## 🌱 Career Objective
+
+To build a strong career in Software Engineering and Artificial Intelligence by developing technical expertise, solving real-world problems, and contributing to innovative projects.
+
+---
+
+## 📈 Core Strengths
+
+✔ Problem Solving
+
+✔ Logical Thinking
+
+✔ Quick Learning Ability
+
+✔ Team Collaboration
+
+✔ Continuous Improvement
+
+---
+
+## 📫 Connect With Me
+
+GitHub: https://github.com/vandanadeshmukh696-byte
+
+---
+
+⭐ *"Learning today, building tomorrow."*
